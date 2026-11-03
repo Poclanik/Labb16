@@ -48,19 +48,40 @@
 //     Console.WriteLine(grade);
 // }
 
-int[] GenerateScheduleSlotsc(int lessonsCount)
-{
-    int[]slots = new int[lessonsCount];
+// int[] GenerateScheduleSlotsc(int lessonsCount)
+// {
+//     int[]slots = new int[lessonsCount];
 
-    for(int i = 0; i < lessonsCount; i++)
-    {
-        slots[i] = i + 1;
-    }
+//     for(int i = 0; i < lessonsCount; i++)
+//     {
+//         slots[i] = i + 1;
+//     }
 
-    return slots;
-}
+//     return slots;
+// }
 
-int[]slots = GenerateScheduleSlotsc(6);
+// int[] GenerateEvenSlots(int lessonsCount)
+//     { int[] lots = new int[lessonsCount];
+//     for(int i=0; i<lessonsCount;i++)
+//     {
+//       for (int j = i + 1; j < lessonsCount; j++)
+//         {
+//             if (j % 2 == 0)
+//             {
+//                 lots[i]=0+j;break;
+//             }
 
-foreach(int slot in slots){Console.WriteLine(slot);}
+//         }
+//     }    
+//         return lots;
+    
+//     }
 
+
+// int[]slots = GenerateScheduleSlotsc(6);
+// int[]lots = GenerateEvenSlots(7);
+
+
+// foreach(int slot in slots){Console.WriteLine(slot);}
+// Console.WriteLine("sdssd");
+// foreach(int i in lots){Console.WriteLine(i);}
