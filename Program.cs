@@ -85,3 +85,59 @@
 // foreach(int slot in slots){Console.WriteLine(slot);}
 // Console.WriteLine("sdssd");
 // foreach(int i in lots){Console.WriteLine(i);}
+
+// int[] grades = {4, 5, 3, 5, 4, 2};
+// Array.Sort(grades);
+
+// foreach(int grade in grades)
+// {
+//     Console.WriteLine(grade);
+// }
+
+//*b
+
+// int[] list = {4,5,-1,3,-2,0};
+// for(int i = 0; i < list.Length; i++)
+//     {if(list[i] < 0)
+//         {list[i] = 0;}
+//     }
+// foreach (int j in list)
+// {
+//     Console.WriteLine(j);
+// }
+
+//*B
+// int[] numbers = {3, 5, 2, 3, 5,6,0};
+
+// for(int i = 0; i < numbers.Length - 1; i++)
+// {
+//     for(int j = 0;j < numbers.Length - 1; j++)
+//     {
+//         if(numbers[j] < numbers[j+1])
+//         {int temp = numbers[j];
+//         numbers[j] = numbers[j+1];
+//         numbers[j+1] = temp;}
+//     }
+// }
+// foreach(int number in numbers)
+// {
+//     Console.WriteLine(number);
+// }
+
+//** 1
+// int [] Massiv = new int[5];
+// for (int i = 0;i < Massiv.Length; i++)
+// {
+//     Massiv[i] = i + 1;
+// }
+// Console.WriteLine(Massiv.Sum());
+
+//**10
+int [] numbers = {1,2,4,7,11,8};
+int maxcount = 0;
+int secondcount = 0;
+    foreach(int j in numbers){
+        if(j > maxcount){secondcount = maxcount; maxcount = j;}
+        else if(j < maxcount && j > secondcount){ secondcount = j;}}
+
+Console.WriteLine(secondcount);
